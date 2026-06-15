@@ -1,0 +1,11 @@
+name: azureml-private-tf-training
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - scikit-learn==1.4.*
+      - pandas==2.2.*
+      - mlflow==2.*
+      - azureml-mlflow==1.*

@@ -1,0 +1,22 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+
+display_name: private-endpoint-training-job
+experiment_name: azureml-private-tf-demo
+description: Sample training job for the network-isolated AML workspace.
+
+code: .
+
+command: >-
+  python train.py
+  --n-estimators ${{inputs.n_estimators}}
+  --max-depth ${{inputs.max_depth}}
+
+inputs:
+  n_estimators: 100
+  max_depth: 5
+
+environment:
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04
+  conda_file: conda.yml
+
+compute: azureml:cpu-cluster
