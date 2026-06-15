@@ -1,0 +1,2 @@
+# Terraform-Azure-ML-workspace-with-private-endpoints
+A Terraform module that provisions a fully network-isolated Azure Machine Learning workspace (Key Vault, ACR, Storage, App Insights), with private endpoints on every service, a VNet with dedicated subnets, correctly wired private DNS zones, an in-VNet compute cluster with no public IP, and RBAC via managed identity — then runs a real training job .
